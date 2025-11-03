@@ -1,0 +1,7 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.6; }
+header { padding: 16px; background: #111; color: #fff; }
+nav a { color: #fff; text-decoration: none; margin-right: 12px; }
+main { padding: 24px; }
+button { padding: 10px 16px; border: 0; background: #2b6cb0; color: #fff; border-radius: 8px; }
+button:hover { filter: brightness(1.1); }
